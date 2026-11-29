@@ -1,5 +1,18 @@
 # Media Bridge
 
+> **Media Bridge is being replaced by [TM Bridge](https://github.com/r-tkbyc/takemotions-bridge)**
+> — one helper app for the TakeMotions glasses apps. Its media and captions work the same way as
+> here (same ports, same answers).
+> Download: https://github.com/r-tkbyc/takemotions-bridge/releases/latest
+>
+> NowPlaying v2.3.0 still works with Media Bridge, but from its next version it will support
+> TM Bridge only. To move: turn Media Bridge's switches off, then turn on Media (and Captions) in
+> TM Bridge. Details: [Moving from Media Bridge](https://github.com/r-tkbyc/takemotions-bridge#moving-from-media-bridge--message-bridge--camera-bridge)
+>
+> **Media Bridge は [TM Bridge](https://github.com/r-tkbyc/takemotions-bridge) に置き換わります。** TM Bridge は TakeMotions のグラスアプリのための、ひとつにまとめた補助アプリです。メディアと字幕はここと同じように動きます（ポートも答えも同じ）。ダウンロード: https://github.com/r-tkbyc/takemotions-bridge/releases/latest
+>
+> NowPlaying v2.3.0 は Media Bridge でも動きますが、次の版からは TM Bridge のみの対応になります。乗り換えるときは、Media Bridge のスイッチをオフにしてから、TM Bridge でメディア（と字幕）をオンにしてください。詳しくは [乗り換える場合](https://github.com/r-tkbyc/takemotions-bridge#media-bridge--message-bridge--camera-bridge-から乗り換える場合) を見てください。
+
 A small Android helper app that makes phone-side data available to TakeMotions glasses apps
 running inside Even Hub (which run in a WebView and can't reach this data directly).
 
